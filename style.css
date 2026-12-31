@@ -16,7 +16,7 @@ a{color:inherit}:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 .ref span{border-left:1px solid var(--line);padding-left:12px}
 .acts{display:flex;gap:8px;flex:none}
 .btn{font:600 13px var(--sans);min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:2px;background:var(--bg);color:var(--ink);cursor:pointer;white-space:nowrap}
-.btn:hover{border-color:var(--ink)}.btn.solid{background:var(--btn);color:var(--btntx);border-color:var(--btn)}
+a.btn{display:inline-flex;align-items:center;text-decoration:none}.btn:hover{border-color:var(--ink)}.btn.solid{background:var(--btn);color:var(--btntx);border-color:var(--btn)}
 .hero{background:var(--soft);border-bottom:2px solid var(--rule);padding:60px 0 48px}
 .kicker{font-size:12px;font-weight:600;color:var(--redtx);letter-spacing:.04em}
 h1{font-size:clamp(1.8rem,1.1rem + 3vw,3.1rem);font-weight:900;letter-spacing:-.02em;line-height:1.16;max-width:940px;margin:18px 0 20px;text-wrap:balance}
@@ -95,7 +95,8 @@ td:first-child{font-size:1rem}td+td::before{content:attr(data-l);display:block;f
 body{font-size:15.5px}.wrap{padding:0 16px}.toc{margin:0 -16px 28px;padding:0 16px}.hero{padding:36px 0 32px}
 .sh{grid-template-columns:46px 1fr}.sh>span{font-size:18px}section+section{margin-top:44px;padding-top:40px}
 .btn{padding:0 11px}.btn .x{display:none}.kpis>div{padding:16px 14px}.call{padding:18px 16px}}
-@media(max-width:359px){.kpis,.meta{grid-template-columns:1fr}.kpis>div+div{border-left:0;border-top:1px solid var(--line)}.ref{font-size:10px}.row{grid-template-columns:88px 1fr 58px;gap:6px}}
+@media(max-width:430px){.ref{font-size:0;gap:0}.ref::before{width:12px;height:12px}}
+@media(max-width:359px){.kpis,.meta{grid-template-columns:1fr}.kpis>div+div{border-left:0;border-top:1px solid var(--line)}.row{grid-template-columns:88px 1fr 58px;gap:6px}}
 @media(min-width:1800px){body{font-size:18px}.wrap{max-width:1480px}.layout{grid-template-columns:290px minmax(0,1fr)}.card,.dash,table{font-size:16px}.kpis p,.src p,.note,.toc a{font-size:15px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{@page{size:A4;margin:14mm}.top,.toc,#progress,.flt{display:none!important}.layout{display:block;padding-top:16px}body{font-size:10.5pt}.card,.chart,.call,tr,.kpis{break-inside:avoid}.sh{break-after:avoid}.trk::before,.kpis,.call,th{print-color-adjust:exact;-webkit-print-color-adjust:exact}section+section{margin-top:28px;padding-top:24px}}
